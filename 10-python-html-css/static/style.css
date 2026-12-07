@@ -1,0 +1,19 @@
+/* ZERAR AS CONFIGUARÇÕES */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* AFETA SOMENTE O TITULO. */
+h1{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: brown;
+}
+
+/* AFETA SOMENTE O PARAGRAFO. */
+p{
+    font-size: 20px;
+    color: blue;
+}
