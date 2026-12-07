@@ -6,14 +6,35 @@
 }
 
 /* AFETA SOMENTE O TITULO. */
-h1{
-    font-size: 40px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: brown;
+body{
+    font-family: 'Arial 12';
+    font-size: 18px;
+    
+    background-image: url(assets/images.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
+
+
+.body-index{
+
+    background-image: url(assets/images.jpg);
+}
+
+.body-sobre{
+    background-image: url(assets/images.jpg);
+}
+
+.body-servicos{
+    background-image: url(assets/images.jpg);
+}
+
 
 /* AFETA SOMENTE O PARAGRAFO. */
 p{
     font-size: 20px;
     color: blue;
 }
+
