@@ -1,40 +1,33 @@
-/* ZERAR AS CONFIGUARÇÕES */
-*{
+/* ZERAR AS CONFIGURAÇÕES */
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
-/* AFETA SOMENTE O TITULO. */
-body{
-    font-family: 'Arial 12';
+body {
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 18px;
-    
-    background-image: url(assets/images.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 
-
-.body-index{
-
-    background-image: url(assets/images.jpg);
+/* Nomes corrigidos para bater com as classes do seu HTML */
+.pagina-index {
+    background-image: url('/static/assets/images.jpg');
 }
 
-.body-sobre{
-    background-image: url(assets/images.jpg);
+.pagina-sobre {
+    background-image: url('/static/assets/images.jpg');
 }
 
-.body-servicos{
-    background-image: url(assets/images.jpg);
+.pagina-servicos {
+    background-image: url('/static/assets/images.jpg');
 }
 
-
-/* AFETA SOMENTE O PARAGRAFO. */
-p{
+p {
     font-size: 20px;
     color: blue;
 }
-
