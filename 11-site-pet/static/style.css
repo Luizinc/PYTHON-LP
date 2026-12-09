@@ -11,10 +11,13 @@ nav{
     top: 0;
 }
 
-h1{
-    text-align: center;
-    font-size: 40px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+/* Dá um fundo branco suave aos textos para facilitar a leitura */
+h1, p {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 10px 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 10px auto;
 }
 
 img{
@@ -35,4 +38,42 @@ footer{
     position: fixed;
     width: 100%;
     bottom: 0;
+}
+
+/* Melhora a fonte e centraliza tudo na tela */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Deixa os links do menu parecidos com botões */
+a {
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #333333;
+    padding: 8px 15px;
+    margin: 0 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.body-index{
+    background-image: url('../static/img/imagem-pet4.jpg');
+}
+
+.body-produtos{
+    background-image: url(../static/img/imagem-produto.jpeg);
+}
+.body-servicos{
+    background-image: url(../static/img/imagem-servico.jpeg);
+}
+.body-sobre{
+    background-image: url(../static/img/imagem-sobre.jpeg);
 }
