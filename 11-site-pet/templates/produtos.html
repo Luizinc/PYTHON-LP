@@ -3,36 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pet Shop</title>
-    <link rel="stylesheet" href="../static/style.css">
+    <title>Produtos - Patinha Dourada</title>
+    <link rel="icon" href="../static/img/icone-patinha-dourada.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../static/style.css?v=4">
 </head>
 <body class="body-produtos">
-        <!-- CABEÇALHO DA PAGINA -->
-    <header>
-        
+    <!-- CABEÇALHO DA PAGINA -->
+    <header class="topo" id="topo">
+        <a href="/" class="marca">
+            <img src="../static/img/logo-patinha-dourada.svg" alt="Patinha Dourada" class="logo">
+        </a>
         <nav>
-            <!-- BARRA DE NAVEGAÇÃO -->
             <a href="/">Home</a>
             <a href="/produtos">Produtos</a>
             <a href="/servicos">Serviços</a>
             <a href="/sobre">Sobre</a>
         </nav>
-        <br>
     </header>
-    
+
     <!-- CONTEUDO DA PAGINA -->
-    <div>
-        <h1>Conheça Nossos Produtos</h1>
-
-
-        <p>Somos uma empresa que busca cuidar do seu pet.</p>
-        <p>Conheça nossos produtos e serviços.</p>
-    </div>
-
+    <main>
+        <div class="conteudo">
+            <h1>Conheça Nossos Produtos</h1>
+            <p>Somos uma empresa que busca cuidar do seu pet.</p>
+            <p>Conheça nossos produtos e serviços.</p>
+            <img src="../static/img/produtos-ilustracao.svg" alt="Prateleira de produtos para pets" class="img-pagina">
+        </div>
+    </main>
 
     <!-- RODAPE DA PAGINA -->
-    <footer>
-        <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <img src="../static/img/icone-patinha-dourada.svg" alt="">
+                    <span>Patinha <b>Dourada</b></span>
+                </a>
+                <p>Cuidando do seu pet com carinho, do banho ao brinquedo favorito.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/produtos">Produtos</a></li>
+                    <li><a href="/servicos">Serviços</a></li>
+                    <li><a href="/sobre">Sobre</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua das Patinhas, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@patinhadourada.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+        <div class="rodape-base">
+            <div>
+                <span>&copy; {{ anoAtual }} Patinha Dourada - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
