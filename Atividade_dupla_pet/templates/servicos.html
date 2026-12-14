@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - Patinha Dourada</title>
+    <link rel="icon" href="{{ url_for('static', filename='imagens/favicon.png') }}" type="image/png">
+    <link rel="stylesheet" href="{{ url_for('static', filename='parceiros.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='servicos.css') }}">
+</head>
+
+<body class="body-servicos">
+    <!-- CABEÇALHO DA PÁGINA -->
+    <header class="topo" id="topo">
+        <a href="/" class="logo-topo">
+            <span>Patinha <b>Dourada</b></span>
+        </a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/parceiros">Parceiros</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/sobre">Sobre</a>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="servicos">
+        <section class="servicos-caixa">
+            <h1>Cuidado Completo para seu Pet</h1>
+            <p class="servicos-texto">
+                Cuidado completo para o seu melhor amigo em um só lugar: banho e tosa, corte de unhas, atendimento veterinário e hotel pet com total segurança e carinho.
+            </p>
+
+            <div class="servicos-grade">
+                <div class="servico-item">
+                    <h3>Banho e Tosa</h3>
+                    <p>Higiene completa com produtos suaves, paciência e todo o carinho que seu pet merece.</p>
+                </div>
+
+                <div class="servico-item">
+                    <h3>Corte de Unhas</h3>
+                    <p>Corte seguro, rápido e delicado para garantir o conforto e a saúde das patinhas do seu amigo.</p>
+                </div>
+
+                <div class="servico-item">
+                    <h3>Veterinário</h3>
+                    <p>Consultas, vacinas e exames preventivos com profissionais atenciosos para garantir a saúde do seu pet.</p>
+                </div>
+
+                <div class="servico-item">
+                    <h3>Hotel Pet</h3>
+                    <p>Hospedagem acolhedora, segura e divertida para o seu pet se sentir em casa enquanto você viaja.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Patinha <b>Dourada</b></span>
+                </a>
+                <p>Cuidando do seu pet com carinho, do banho ao brinquedo favorito.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/parceiros">Parceiros</a></li>
+                    <li><a href="/servicos">Serviços</a></li>
+                    <li><a href="/sobre">Sobre</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua das Patinhas, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@patinhadourada.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="rodape-base">
+            <div>
+                <span>&copy; {{ anoAtual }} Patinha Dourada - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
